@@ -145,6 +145,7 @@ h3. Perl
 | *URI::Escape* | | liburi-perl |
 
 Библиотеки для работы пакета wiki:
+
 | Библиотека | Пример пакета для Fedora Linux |
 | *Text::Diff* | perl-Text-Diff-1.37-6.fc15.noarch |
 | *Text::MultiMarkdown* | perl-Text-MultiMarkdown-1.000034-1.fc15.noarch |
