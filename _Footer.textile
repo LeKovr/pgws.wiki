@@ -1,9 +1,0 @@
-footer test
-[[_TOC_]]
-{:toc} 
-
-[TOC]
-
-# Section 1
-## Sub-section 1
-# Section 2
