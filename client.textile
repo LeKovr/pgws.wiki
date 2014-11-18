@@ -1,9 +1,32 @@
+---
+title: Реализация доступа извне
+---
+
 h1. Реализация доступа извне
 
 В дополнение к [[доступу из javascript|js]], доступ к API из внешних приложений может производится по [[стандартному протоколу|rpc]].
 Для языка программирования, на котором написано внешнее приложение, необходимо найти (или реализовать) соответствующую библиотеку.
 
 Ниже приведен пример вызова из приложения на perl
+
+```perl
+use JSON::RPC::Client;
+
+my $client = new JSON::RPC::Client;
+
+my $url = 'http://test.tender.pro/api/';
+
+```
+
+
+```perl
+   use JSON::RPC::Client;
+
+   my $client = new JSON::RPC::Client;
+
+   my $url = 'http://test.tender.pro/api/';
+
+```
 
 <pre><code class="perl">
 
