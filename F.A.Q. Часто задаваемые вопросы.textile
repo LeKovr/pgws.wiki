@@ -1,7 +1,5 @@
 h1. F.A.Q. Часто задаваемые вопросы
 
-{{toc}}
-
 h2. Что такое PGWS?
 
 "PGWS" - это платформа для создания веб-приложений, у которых вся прикладная логика оформлена в виде списка вызываемых функций (методов), а интерфейс может быть как встроен в приложение, так и работать с этими методами извне по протоколу "JSON-RPC":http://www.jsonrpc.org/specification.
@@ -30,7 +28,7 @@ h2. Что означает "PGWS"?
 
 PGWS(PostgreSQL Web Services) - это сочетание двух аббревиатур, PG и WS.
 
-Основная задача проекта - сделать из "SQL":http://ru.wikipedia.org/wiki/SQL -запроса "веб-сервис":http://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B1-%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0. Отсюда *W*(eb) *S*(ervices).
+Основная задача проекта - сделать из "SQL":http://ru.wikipedia.org/wiki/SQL запроса "веб-сервис":https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B1-%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0. Отсюда *W*(eb) *S*(ervices).
 
 SQL-запросы выполняются "СУБД":http://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BB%D1%8F%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%A1%D0%A3%D0%91%D0%94 и проект использует, на наш взгляд, самую подходящую из них - "PostgreSQL":http://www.postgresql.org/. Префикс *PG*(Pg) является стандартным для "PostgreSQL":http://www.postgresql.org/ приложений.
 
@@ -102,7 +100,7 @@ h2. Каковы перспективы проекта?
 h2. Что еще почитать про PGWS?
 
 Исходники проекта доступны на github.com - https://github.com/LeKovr/pgws
-Документация размещена и постоянно обновляется тут - http://rm2.tender.pro/projects/pgws/wiki
+Документация размещена и постоянно обновляется тут - https://github.com/LeKovr/pgws/wiki
 
 h2. Как можно поучаствовать?
 
