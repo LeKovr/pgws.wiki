@@ -1,3 +1,5 @@
+h1. Инструкция по использованию
+
 h2. Использование API
 
 Список доступных методов API размещается на странице документации (текущая - http://www.tender.pro/api/docs/smd). В будущем это описание будет доступно также и в JSON (в формате "SMD":http://groups.google.com/group/json-rpc/web/simple-method-description-for-json-rpc-example)
