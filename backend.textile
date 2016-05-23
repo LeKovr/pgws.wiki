@@ -76,7 +76,7 @@ CREATE OR REPLACE FUNCTION wiki.fs_files(a_id ws.d_id, a_file_code ws.d_string D
  STABLE
 AS $function$ /* wiki:wiki:51_file.sql / 14 */ 
   -- a_id:    ID статьи
-  -- a_file_id: ID файла
+  -- a_file_code: Код файла
   SELECT * FROM fs.file_list(wiki.const_doc_class_id(), fs.const_folder_code_default(), $1, $2);
 $function$
 
@@ -85,6 +85,9 @@ INSERT INTO ws.method (code, class_id , action_id, cache_id, rvf_id) VALUES
 , ('wiki.fs_files',         :DID, 1, 3, 7)
 ;
 </code></pre>
+Примечание.
+Конструкция @/* wiki:wiki:51_file.sql / 14 */@ содержит информацию о размещении функции в файле и добавляется автоматически при сборке.
+
 
 h2. Perl-методы
 
