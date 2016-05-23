@@ -67,6 +67,25 @@ _Вопрос добавления типа "9. массив 1й строки р
 
 Кроме того, функция может вернуть код ошибки, который будет дополнен описанием (из таблицы ws.error) и передан в ответе клиенту как ошибка уровня приложения (кроме случая системной ошибки "нет доступа") для метода в целом (Например: _RAISE EXCEPTION '%', ws.error_str(ERR_NOINTERNAL, a_id::text);_) или с указанием связанного аргумента (Например: _RAISE EXCEPTION '%', ws.perror_str(ERR_NOTFOUND, 'id', a_id::text);_)
 
+h3. Пример
+
+<pre><code class="sql">
+CREATE OR REPLACE FUNCTION wiki.fs_files(a_id ws.d_id, a_file_code ws.d_string DEFAULT NULL::text)
+ RETURNS SETOF fs.file_info
+ LANGUAGE sql
+ STABLE
+AS $function$ /* wiki:wiki:51_file.sql / 14 */ 
+  -- a_id:    ID статьи
+  -- a_file_id: ID файла
+  SELECT * FROM fs.file_list(wiki.const_doc_class_id(), fs.const_folder_code_default(), $1, $2);
+$function$
+
+\set DID wiki.const_doc_class_id()  -- doc class id
+INSERT INTO ws.method (code, class_id , action_id, cache_id, rvf_id) VALUES
+, ('wiki.fs_files',         :DID, 1, 3, 7)
+;
+</code></pre>
+
 h2. Perl-методы
 
 Методы размещаются в пакетах, наследующих *PWL::Plugin*. Имя пакета должно начинаться с *PWL::Plugin* и этот префикс при регистрации не указывается.
